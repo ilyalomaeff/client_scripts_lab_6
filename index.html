@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доска комментариев</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Доска комментариев</h1>
+    <form>
+      <label for="name">Имя <small>2–30 символов</small></label>
+      <input id="name" autocomplete="name">
+      <label for="comment">Комментарий <small>1–200 символов</small></label>
+      <textarea id="comment" rows="4"></textarea>
+      <p id="error" role="alert"></p>
+      <button>Добавить</button>
+    </form>
+    <h2 aria-live="polite">Комментарии (<span id="count">0</span>)</h2>
+    <ol></ol>
+  </main>
+</body>
+</html>
